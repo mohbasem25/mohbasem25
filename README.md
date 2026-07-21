@@ -1,6 +1,6 @@
 # Mohamed Elaadly
 
-QA Engineer at **Astra Tech**, leading QA for the **Botim** merchant acquiring & payment core platform — CIT/MIT-compliant payment flows, dynamic currency conversion, and card/settlement data integrity across millions of transactions. ISTQB-certified across Foundation, Test Automation Engineering, Performance, and Automotive testing.
+QA Engineer at **Botim Astra Tech**, leading QA for the merchant acquiring & payment core platform — CIT/MIT-compliant payment flows, dynamic currency conversion, and card/settlement data integrity across millions of transactions. ISTQB-certified across Foundation, Test Automation Engineering, Performance, and Automotive testing.
 
 I test the systems people trust with their money, and lately, the AI/GenAI systems being trusted with everything else — static analysis models, NLP requirement checkers, ML classifiers, and LLM outputs.
 
@@ -31,6 +31,14 @@ I test the systems people trust with their money, and lately, the AI/GenAI syste
 | [qa-appium-mobile](https://github.com/mohbasem25/qa-appium-mobile) | Java + Appium native mobile automation, 30 tests, emulator-based CI |
 | [qa-api-restassured](https://github.com/mohbasem25/qa-api-restassured) | Dual-track API testing: REST Assured (Java) + Postman/Newman, schema validation |
 | [qa-manual-testing](https://github.com/mohbasem25/qa-manual-testing) | 160+ manual test cases, ISTQB test-design techniques, bug reports, RTM |
+
+## Videos
+
+Short testing explainers I post on LinkedIn — [watch them on my portfolio](https://mohbasem25.github.io/#videos):
+- Error vs. Defect vs. Failure vs. Root Cause
+- 6 Performance Testing Types
+- ISTQB CTFL Chapter 3: Static Testing
+- A Small Defect Can Be a Financial Incident
 
 ## Certifications
 
